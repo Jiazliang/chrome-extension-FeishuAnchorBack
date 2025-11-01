@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "飞书跳转回退",
+  "version": "1.0",
+  "description": "增强飞书文档的跳转导航功能，使其能够支持后退操作",
+  "homepage_url": "https://github.com/yourusername/chrome-extension-FeishuAnchorBack",
+  "author": {
+    "name": "Your Name"
+  },
+  "permissions": [],
+  "content_scripts": [
+    {
+      "matches": [
+        "https://*.feishu.cn/*"
+      ],
+      "js": ["content.js"]
+    }
+  ],
+  "icons": {
+    "16": "icon16.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  }
+}
